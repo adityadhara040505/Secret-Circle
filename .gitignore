@@ -1,0 +1,52 @@
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+.idea/
+.gradle
+build/
+.DS_Store
+*.iml
+*.log
+*.swp
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+.env
+
+# Gradle
+.gradle/
+local.properties
+gradle.properties
+
+# Build outputs
+*.jar
+*.rar
+*.zip
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploads directory (keep structure but ignore content)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+

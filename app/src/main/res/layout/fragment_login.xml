@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔮"
+            android:textSize="72sp"
+            android:gravity="center"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="48dp" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join the Circle"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvWelcome" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pick a name to enter the game"
+            android:textSize="15sp"
+            android:textColor="#B8B3CC"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+        <!-- Avatar picker -->
+        <TextView
+            android:id="@+id/tvChooseAvatar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Your Avatar"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="40dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvSubtitle" />
+
+        <HorizontalScrollView
+            android:id="@+id/scrollAvatars"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvChooseAvatar">
+
+            <LinearLayout
+                android:id="@+id/avatarContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <!-- Avatar 1 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar1"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🐺" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_1" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 2 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar2"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🦊" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_2" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 3 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar3"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🐱" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_3" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 4 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar4"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🦁" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_4" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 5 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar5"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🐸" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_5" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 6 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar6"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🐼" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_6" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 7 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp" android:layout_marginEnd="12dp">
+                    <TextView android:id="@+id/avatar7"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🐯" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_7" android:padding="8dp" />
+                </FrameLayout>
+
+                <!-- Avatar 8 -->
+                <FrameLayout android:layout_width="72dp" android:layout_height="72dp">
+                    <TextView android:id="@+id/avatar8"
+                        android:layout_width="64dp" android:layout_height="64dp"
+                        android:text="🦋" android:textSize="32sp" android:gravity="center"
+                        android:background="@drawable/bg_card"
+                        android:layout_gravity="center"
+                        android:tag="avatar_8" android:padding="8dp" />
+                </FrameLayout>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Username input -->
+        <TextView
+            android:id="@+id/tvEnterName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Nickname"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/scrollAvatars" />
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter your nickname..."
+            android:textColorHint="#6B6580"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:maxLength="20"
+            android:inputType="text"
+            android:singleLine="true"
+            android:imeOptions="actionDone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvEnterName" />
+
+        <!-- Error text -->
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#EF4444"
+            android:textSize="14sp"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etUsername" />
+
+        <!-- Join button -->
+        <Button
+            android:id="@+id/btnJoinCircle"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Join the Circle 🔮"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_button_primary"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="32dp"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:elevation="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvError" />
+
+        <!-- Loading indicator -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:indeterminateTint="@color/brand_primary"
+            app:layout_constraintBottom_toBottomOf="@+id/btnJoinCircle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/btnJoinCircle" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

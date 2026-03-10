@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.secretcircle.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/loginFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/homeFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.secretcircle.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.secretcircle.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_lobby"
+            app:destination="@id/lobbyFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+        <argument
+            android:name="roomCode"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="roomId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lobbyFragment"
+        android:name="com.example.secretcircle.ui.lobby.LobbyFragment"
+        android:label="Lobby"
+        tools:layout="@layout/fragment_lobby">
+        <argument
+            android:name="roomCode"
+            app:argType="string" />
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <argument
+            android:name="isHost"
+            app:argType="boolean"
+            android:defaultValue="false" />
+        <action
+            android:id="@+id/action_lobby_to_submission"
+            app:destination="@id/submissionFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/submissionFragment"
+        android:name="com.example.secretcircle.ui.submission.SubmissionFragment"
+        android:label="Submit Secret"
+        tools:layout="@layout/fragment_submission">
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <argument
+            android:name="roomCode"
+            app:argType="string" />
+        <argument
+            android:name="deadline"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_submission_to_guessing"
+            app:destination="@id/guessingFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/guessingFragment"
+        android:name="com.example.secretcircle.ui.guessing.GuessingFragment"
+        android:label="Guess"
+        tools:layout="@layout/fragment_guessing">
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <argument
+            android:name="roomCode"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_guessing_to_truth_dare"
+            app:destination="@id/truthDareFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out" />
+        <action
+            android:id="@+id/action_guessing_to_leaderboard"
+            app:destination="@id/leaderboardFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/truthDareFragment"
+        android:name="com.example.secretcircle.ui.truthdare.TruthDareFragment"
+        android:label="Truth or Dare"
+        tools:layout="@layout/fragment_truth_dare">
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <argument
+            android:name="roomCode"
+            app:argType="string" />
+        <argument
+            android:name="truth"
+            app:argType="string" />
+        <argument
+            android:name="dare"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_truth_dare_to_guessing"
+            app:destination="@id/guessingFragment"
+            app:popUpTo="@id/guessingFragment"
+            app:popUpToInclusive="true"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.example.secretcircle.ui.leaderboard.LeaderboardFragment"
+        android:label="Leaderboard"
+        tools:layout="@layout/fragment_leaderboard">
+        <argument
+            android:name="roomId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_leaderboard_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+</navigation>

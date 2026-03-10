@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark purple brand colors -->
+    <color name="brand_primary">#7C3AED</color>
+    <color name="brand_secondary">#EC4899</color>
+    <color name="brand_accent">#F59E0B</color>
+    <color name="brand_success">#10B981</color>
+    <color name="brand_danger">#EF4444</color>
+
+    <!-- Background gradient colors -->
+    <color name="bg_dark">#0F0A1E</color>
+    <color name="bg_dark_2">#1A0F2E</color>
+    <color name="bg_card">#1E1333</color>
+    <color name="bg_surface">#271845</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8B3CC</color>
+    <color name="text_hint">#6B6580</color>
+
+    <!-- Purple shades -->
+    <color name="purple_100">#EDE9FE</color>
+    <color name="purple_300">#A78BFA</color>
+    <color name="purple_500">#8B5CF6</color>
+    <color name="purple_600">#7C3AED</color>
+    <color name="purple_700">#6D28D9</color>
+    <color name="purple_900">#2E1065</color>
+
+    <!-- Pink shades -->
+    <color name="pink_400">#F472B6</color>
+    <color name="pink_500">#EC4899</color>
+
+    <!-- Translucent surfaces -->
+    <color name="surface_glass">#33FFFFFF</color>
+    <color name="surface_card">#221540</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- State colors -->
+    <color name="correct_green">#10B981</color>
+    <color name="wrong_red">#EF4444</color>
+    <color name="neutral_gray">#6B7280</color>
+
+    <!-- Avatar colors -->
+    <color name="avatar_1">#7C3AED</color>
+    <color name="avatar_2">#EC4899</color>
+    <color name="avatar_3">#F59E0B</color>
+    <color name="avatar_4">#10B981</color>
+    <color name="avatar_5">#3B82F6</color>
+    <color name="avatar_6">#EF4444</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
